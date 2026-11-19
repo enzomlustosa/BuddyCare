@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.BuddyCare" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/tangerine</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/hot_pink</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:colorBackground">@color/off_white</item>
+        <item name="colorSurface">@color/surface_white</item>
+        <item name="colorError">@color/error_red</item>
+        <item name="android:fontFamily">@font/poppins_regular</item>
+        <item name="fontFamily">@font/poppins_regular</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:statusBarColor">@color/off_white</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

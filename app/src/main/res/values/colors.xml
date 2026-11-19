@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Paleta Oficial BuddyCare -->
+    <color name="hot_pink">#FF2596</color>
+    <color name="tangerine">#FF7E57</color>
+    <color name="mustard">#FFC400</color>
+    <color name="off_white">#FFF7F5</color>
+    <color name="macchiato_brown">#5D3F4F</color>
+    <color name="dark_chocolate">#2C1F26</color>
+
+    <!-- Superfícies e Bordas (Fiel aos protótipos Figma) -->
+    <color name="surface_white">#FFFFFF</color>
+    <color name="surface_input_login">#FFFDFC</color>
+    <color name="border_login">#B8A9B0</color>
+    <color name="border_card">#EFE3DF</color>
+    <color name="divider_soft">#F2E6E2</color>
+
+    <!-- Destaques Pêssego e Rosa Claro -->
+    <color name="peach_card">#FDECE2</color>
+    <color name="peach_selected">#FFD2B8</color>
+    <color name="pink_pill_bg">#FFEAF4</color>
+    <color name="pink_dashed_bg">#FFF0F6</color>
+    <color name="orange_dashed_bg">#FFF8F3</color>
+
+    <!-- Textos -->
+    <color name="text_primary">#2C1F26</color>
+    <color name="text_secondary">#5D3F4F</color>
+    <color name="text_hint">#9E8993</color>
+
+    <!-- Indicadores de Preço e Status -->
+    <color name="green_fixed_bg">#E3F6EC</color>
+    <color name="green_fixed_text">#1E7E48</color>
+    <color name="teal_negotiable_bg">#DFF4F4</color>
+    <color name="teal_negotiable_text">#0F6D72</color>
+    <color name="error_red">#D32F2F</color>
+</resources>

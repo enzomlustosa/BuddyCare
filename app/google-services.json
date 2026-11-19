@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "461189552726",
+    "project_id": "buddycare-pi",
+    "storage_bucket": "buddycare-pi.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:461189552726:android:5415c6479fb23d78ca39f7",
+        "android_client_info": {
+          "package_name": "com.example.buddycare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxerTwhzZwatsvhJ26eib3XzZwLeDS8os"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

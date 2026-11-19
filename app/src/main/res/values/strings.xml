@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">BuddyCare</string>
+
+    <!-- Navegação -->
+    <string name="nav_inicio">Início</string>
+    <string name="nav_pets">Pets</string>
+    <string name="nav_agenda">Agenda</string>
+    <string name="nav_perfil">Perfil</string>
+
+    <!-- Login e Registro -->
+    <string name="email_label">Email</string>
+    <string name="senha_label">Senha</string>
+    <string name="email_hint">Insira seu Email vinculado ao perfil.</string>
+    <string name="senha_hint">Insira a senha vinculada ao perfil.</string>
+    <string name="btn_entrar">Entrar</string>
+    <string name="nao_tem_conta">Não tem uma conta? </string>
+    <string name="cadastre_se_aqui">Cadastre-se aqui!</string>
+    <string name="ja_tem_conta">Já tem uma conta? </string>
+    <string name="entre_aqui">Entre aqui!</string>
+    <string name="usar_conta_demo">Usar conta demonstrativa offline</string>
+    <string name="titulo_registro">Crie sua conta</string>
+    <string name="subtitulo_registro">Preencha seus dados para começar no BuddyCare.</string>
+    <string name="nome_completo">Nome completo</string>
+    <string name="telefone_label">Telefone</string>
+    <string name="btn_cadastrar">Cadastrar-se</string>
+
+    <!-- Home -->
+    <string name="home_subtitulo">Vamos cuidar de quem faz você feliz?</string>
+    <string name="home_banner_titulo">Precisa de um cuidador?</string>
+    <string name="home_banner_desc">Seja para um passeio ou para cuidar enquanto você não pode, publique seu anúncio no BuddyCare em poucos instantes!</string>
+    <string name="home_banner_cta">Crie um anúncio e ache um cuidador</string>
+    <string name="home_seus_pets">Seus pets</string>
+    <string name="home_meus_pets_pill">Meus Pets</string>
+    <string name="home_proximo_cuidado">Próximo cuidado</string>
+    <string name="home_ver_tudo_pill">Ver Tudo</string>
+    <string name="status_confirmado">Confirmado</string>
+
+    <!-- Pets -->
+    <string name="pets_titulo">Meus Pets</string>
+    <string name="pets_subtitulo">Gerencie os animais cadastrados no seu perfil.</string>
+    <string name="pet_form_titulo">Vamos conhecer seu pet.</string>
+    <string name="pet_form_subtitulo">Preencha as informações a seguir para cuidarmos de quem te faz feliz.</string>
+    <string name="pet_nome_label">Nome do seu Pet</string>
+    <string name="pet_nome_hint">Belinha</string>
+    <string name="pet_tipo_label">Tipo de Pet</string>
+    <string name="pet_especie_label">Espécie</string>
+    <string name="pet_raca_label">Raça</string>
+    <string name="pet_data_nasc_label">Data de Nascimento</string>
+    <string name="pet_idade_label">Idade</string>
+    <string name="pet_sexo_label">Sexo</string>
+    <string name="pet_porte_label">Porte</string>
+
+    <!-- Anúncios -->
+    <string name="meus_anuncios_titulo">Meus Anúncios</string>
+    <string name="meus_anuncios_subtitulo">Consulte, edite ou crie anúncios de cuidado para seus pets.</string>
+    <string name="criar_anuncio_titulo">Criar anúncio</string>
+    <string name="editar_anuncio_titulo">Editar anúncio</string>
+    <string name="criar_anuncio_subtitulo">Encontre o cuidado ideal para o seu pet.</string>
+
+    <!-- Agenda -->
+    <string name="agenda_titulo">Minha Agenda</string>
+    <string name="agenda_subtitulo">Os próximos cuidados dos seus pets, em um só lugar.</string>
+    <string name="agenda_proximos">Próximos agendamentos</string>
+    <string name="agenda_banner_titulo">Precisa reagendar ou cancelar?</string>
+    <string name="agenda_banner_sub">Toque no agendamento para ver as opções.</string>
+
+    <!-- Perfil -->
+    <string name="perfil_titulo">Meu Perfil</string>
+    <string name="perfil_subtitulo">Gerencie seus dados pessoais no BuddyCare.</string>
+</resources>
