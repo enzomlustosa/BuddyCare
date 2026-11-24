@@ -213,7 +213,11 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:background="@drawable/bg_pill_pink"
+                    android:drawableStart="@drawable/ic_location_sm"
+                    android:drawablePadding="5dp"
+                    android:drawableTint="@color/hot_pink"
                     android:fontFamily="@font/poppins_semibold"
+                    android:gravity="center_vertical"
                     android:includeFontPadding="false"
                     android:paddingStart="12dp"
                     android:paddingTop="5dp"
@@ -252,6 +256,9 @@
                     android:layout_marginEnd="8dp"
                     android:layout_weight="1"
                     android:background="@drawable/bg_input_white_card"
+                    android:drawableStart="@drawable/ic_location_md"
+                    android:drawablePadding="8dp"
+                    android:drawableTint="@color/tangerine"
                     android:fontFamily="@font/poppins_regular"
                     android:hint="Cidade"
                     android:inputType="textCapWords"
@@ -438,6 +445,14 @@
                 android:layout_marginTop="18dp"
                 android:gravity="center_vertical"
                 android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:layout_marginEnd="6dp"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_notes"
+                    app:tint="@color/tangerine" />
 
                 <TextView
                     android:layout_width="0dp"

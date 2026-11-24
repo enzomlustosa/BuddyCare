@@ -21,6 +21,7 @@ import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.widget.AppCompatButton;
 import androidx.core.content.ContextCompat;
+import androidx.core.widget.ImageViewCompat;
 
 import com.example.buddycare.R;
 import com.example.buddycare.dao.PetDAO;
@@ -120,7 +121,7 @@ public class PetFormActivity extends AppCompatActivity {
                 sucesso -> {
                     if (sucesso && arquivoCameraTemp != null && arquivoCameraTemp.exists()) {
                         caminhoFotoAtual = arquivoCameraTemp.getAbsolutePath();
-                        ImageUtils.carregarImagem(this, caminhoFotoAtual, imgFotoPetForm, R.drawable.foto_pet1);
+                        exibirFotoPet(caminhoFotoAtual);
                     }
                 }
         );
@@ -132,7 +133,7 @@ public class PetFormActivity extends AppCompatActivity {
                         String caminhoSalvo = ImageUtils.copiarImagemParaInterno(this, uri);
                         if (caminhoSalvo != null) {
                             caminhoFotoAtual = caminhoSalvo;
-                            ImageUtils.carregarImagem(this, caminhoFotoAtual, imgFotoPetForm, R.drawable.foto_pet1);
+                            exibirFotoPet(caminhoFotoAtual);
                         } else {
                             Toast.makeText(this, "Não foi possível carregar a imagem selecionada.", Toast.LENGTH_SHORT).show();
                         }
@@ -218,6 +219,14 @@ public class PetFormActivity extends AppCompatActivity {
 
     private void abrirGaleria() {
         galeriaLauncher.launch("image/*");
+    }
+
+    private void exibirFotoPet(String caminho) {
+        imgFotoPetForm.setPadding(0, 0, 0, 0);
+        ImageViewCompat.setImageTintList(imgFotoPetForm, null);
+        imgFotoPetForm.setColorFilter(null);
+        imgFotoPetForm.setScaleType(ImageView.ScaleType.CENTER_CROP);
+        ImageUtils.carregarImagem(this, caminho, imgFotoPetForm, R.drawable.foto_pet1);
     }
 
     private void abrirCalendarioNascimento() {
@@ -326,7 +335,7 @@ public class PetFormActivity extends AppCompatActivity {
 
         caminhoFotoAtual = petEdicao.getFoto() != null ? petEdicao.getFoto() : "";
         if (!TextUtils.isEmpty(caminhoFotoAtual)) {
-            ImageUtils.carregarImagem(this, caminhoFotoAtual, imgFotoPetForm, R.drawable.foto_pet1);
+            exibirFotoPet(caminhoFotoAtual);
         }
     }
 
