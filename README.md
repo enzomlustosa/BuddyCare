@@ -54,7 +54,8 @@ Projeto desenvolvido para o Projeto Integrador (P.I.) do 4º semestre do curso d
 
 ---
 
-### Autor
+### Autores
 
 - **Enzo Meneghin Lustosa**
+- **Gabrielli Campos Quitzau**
 - FATEC Indaiatuba — DSM (4º Semestre)
